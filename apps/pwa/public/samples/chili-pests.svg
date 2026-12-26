@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.5" r="0.8">
+      <stop offset="0" stop-color="#3c6a30"/>
+      <stop offset="1" stop-color="#132a15"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#78b043"/>
+      <stop offset="1" stop-color="#3b7a25"/>
+    </linearGradient>
+    <linearGradient id="chili" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b3121a"/>
+      <stop offset="0.5" stop-color="#e2262b"/>
+      <stop offset="1" stop-color="#a50f16"/>
+    </linearGradient>
+    <g id="aphid">
+      <ellipse rx="11" ry="7" fill="#b9e07a" stroke="#6f9a37" stroke-width="1.5"/>
+      <circle cx="-10" cy="0" r="3.5" fill="#94c35a"/>
+      <path d="M-12 -3 l-7 -6 M-12 3 l-7 6 M4 -6 l3 -6 M4 6 l3 6" stroke="#5d822c" stroke-width="1.3"/>
+    </g>
+    <g id="whitefly">
+      <ellipse cx="-6" cy="-5" rx="10" ry="6" fill="#ffffff" transform="rotate(-25)"/>
+      <ellipse cx="-6" cy="5" rx="10" ry="6" fill="#f3f3f3" transform="rotate(25)"/>
+      <ellipse rx="6" ry="3.5" fill="#e8e2a8"/>
+    </g>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- chili fruit -->
+  <path d="M640 40 C 690 60, 700 160, 690 300 C 680 430, 650 520, 620 560 C 610 470, 600 330, 605 200 C 608 120, 615 60, 640 40 Z" fill="url(#chili)"/>
+  <path d="M628 40 q 12 -30 34 -26" stroke="#3e7a22" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- leaf -->
+  <path d="M40 520 C 120 260, 330 90, 600 80 C 560 330, 360 520, 40 520 Z" fill="url(#leaf)" stroke="#2f5e1d" stroke-width="4"/>
+  <g stroke="#a9d06e" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8">
+    <path d="M60 505 Q 300 330 590 92"/>
+    <path d="M200 400 Q 190 300 240 230"/><path d="M200 400 Q 290 410 360 380"/>
+    <path d="M330 300 Q 330 220 380 160"/><path d="M330 300 Q 420 300 480 270"/>
+    <path d="M450 200 Q 460 150 500 120"/>
+  </g>
+  <!-- aphid colony (box 1) -->
+  <use href="#aphid" x="250" y="250"/><use href="#aphid" x="275" y="268" transform="rotate(0)"/>
+  <use href="#aphid" x="300" y="245"/><use href="#aphid" x="262" y="292"/>
+  <use href="#aphid" x="290" y="300"/><use href="#aphid" x="320" y="280"/>
+  <use href="#aphid" x="236" y="275"/><use href="#aphid" x="312" y="318"/>
+  <use href="#aphid" x="345" y="300"/><use href="#aphid" x="282" y="225"/>
+  <use href="#aphid" x="225" y="310"/><use href="#aphid" x="330" y="245"/>
+  <!-- scattered aphids -->
+  <use href="#aphid" x="170" y="420"/><use href="#aphid" x="195" y="440"/>
+  <use href="#aphid" x="430" y="200"/><use href="#aphid" x="455" y="215"/>
+  <use href="#aphid" x="140" y="455"/><use href="#aphid" x="400" y="235"/>
+  <!-- whiteflies (box 2) -->
+  <use href="#whitefly" x="420" y="330"/><use href="#whitefly" x="455" y="350"/>
+  <use href="#whitefly" x="440" y="385"/><use href="#whitefly" x="478" y="320"/>
+  <use href="#whitefly" x="400" y="370"/><use href="#whitefly" x="485" y="380"/>
+  <use href="#whitefly" x="520" y="250"/><use href="#whitefly" x="350" y="420"/>
+  <use href="#whitefly" x="560" y="180"/><use href="#whitefly" x="300" y="440"/>
+  <use href="#whitefly" x="250" y="470"/><use href="#whitefly" x="540" y="215"/>
+</svg>

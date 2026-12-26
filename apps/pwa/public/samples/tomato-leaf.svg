@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#3f6b2e"/>
+      <stop offset="1" stop-color="#16301a"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fb34a"/>
+      <stop offset="0.55" stop-color="#5a9a35"/>
+      <stop offset="1" stop-color="#3d7a26"/>
+    </linearGradient>
+    <radialGradient id="yellow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d8c64a" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#d8c64a" stop-opacity="0"/>
+    </radialGradient>
+    <g id="spot">
+      <circle r="30" fill="url(#yellow)"/>
+      <circle r="17" fill="#6b4a22"/>
+      <circle r="13" fill="none" stroke="#3a2510" stroke-width="2.5"/>
+      <circle r="8" fill="none" stroke="#3a2510" stroke-width="2"/>
+      <circle r="3.5" fill="#2a1a0a"/>
+    </g>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="480" cy="520" rx="140" ry="90" fill="#2b4f22" opacity="0.6"/>
+  <ellipse cx="90" cy="110" rx="120" ry="70" fill="#2f5626" opacity="0.5"/>
+  <!-- leaflet -->
+  <path d="M300 40 C 410 90, 500 190, 492 320 C 486 430, 400 520, 300 565 C 200 520, 114 430, 108 320 C 100 190, 190 90, 300 40 Z"
+        fill="url(#leaf)" stroke="#2f5e1d" stroke-width="4"/>
+  <!-- serrated edge hint -->
+  <path d="M300 40 C 410 90, 500 190, 492 320 C 486 430, 400 520, 300 565 C 200 520, 114 430, 108 320 C 100 190, 190 90, 300 40 Z"
+        fill="none" stroke="#9cc960" stroke-width="2" stroke-dasharray="6 10" opacity="0.6"/>
+  <!-- veins -->
+  <g stroke="#a9d06e" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M300 60 L 300 560"/>
+    <path d="M300 150 Q 360 170 430 140"/><path d="M300 150 Q 240 170 170 140"/>
+    <path d="M300 240 Q 380 260 470 230"/><path d="M300 240 Q 220 260 130 230"/>
+    <path d="M300 340 Q 380 360 465 340"/><path d="M300 340 Q 220 360 135 340"/>
+    <path d="M300 440 Q 360 460 420 450"/><path d="M300 440 Q 240 460 180 450"/>
+  </g>
+  <!-- yellowing patch on the left edge -->
+  <path d="M120 300 C 140 230, 190 200, 220 260 C 240 320, 200 400, 150 410 C 120 380, 112 340, 120 300 Z" fill="#c9b743" opacity="0.55"/>
+  <!-- early blight lesions -->
+  <use href="#spot" x="210" y="190"/>
+  <use href="#spot" x="380" y="250" transform="scale(1)"/>
+  <use href="#spot" x="180" y="330"/>
+  <use href="#spot" x="340" y="420"/>
+  <use href="#spot" x="250" y="470" transform="translate(0 0)"/>
+  <use href="#spot" x="420" y="360"/>
+  <g transform="translate(160 260) scale(0.6)"><use href="#spot"/></g>
+  <g transform="translate(330 150) scale(0.55)"><use href="#spot"/></g>
+</svg>

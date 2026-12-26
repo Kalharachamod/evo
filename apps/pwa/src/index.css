@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-[#f4f8f3] font-sans text-slate-800 antialiased;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-forest-400 ring-offset-1;
+  }
+}
+
+/* Field labels on the farm maps (Leaflet divIcons) */
+.fl-full {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  color: #fff;
+  font: 600 13px/1.25 Poppins, system-ui, sans-serif;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+.fl-full b {
+  display: block;
+}
+.fl-mini {
+  transform: translate(-50%, -50%);
+  width: max-content;
+  text-align: center;
+  color: #fff;
+  font: 600 12px/1.2 Poppins, system-ui, sans-serif;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+.fl-mini i {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin: 0 auto 2px;
+  border-radius: 999px;
+  border: 2px solid #fff;
+  font-style: normal;
+  font-size: 12px;
+}
+.fl-mini b {
+  display: block;
+}
+
+/* Leaflet field labels */
+.leaflet-tooltip.field-label {
+  background: rgba(8, 38, 25, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  color: #fff;
+  font-family: Poppins, system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  padding: 4px 8px;
+  box-shadow: none;
+}
+.leaflet-tooltip.field-label::before {
+  display: none;
+}
+.leaflet-container {
+  font-family: Poppins, system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
